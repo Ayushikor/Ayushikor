@@ -81,40 +81,11 @@ A dinner bill splitting application designed to make sharing expenses easier.
 
 ---
 
+<h3 align="center">🐍 Contribution Snake</h3>
 
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake Animation
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: Ayushikor
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-
-      - name: Publish Snake Animation
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./dist
-          publish_branch: output
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Ayushikor/Ayushikor/output/github-snake-dark.svg" alt="Contribution Snake" />
+</p>
 
 ---
 
